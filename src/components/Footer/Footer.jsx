@@ -38,10 +38,10 @@ function Footer() {
                 <div className={styles.module}>
 
                     <button onClick={() => setShow(false)} className={styles.x} >
-                        
+
                         <img src={x} alt="" />
 
-                         </button>
+                    </button>
 
                     <div className={styles.module1}>
 
